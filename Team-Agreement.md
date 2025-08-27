@@ -3,7 +3,7 @@
 Each iteration starts on Wednesday and ends on Tuesday.
 
 - At the start of each iteration, the Vision, Project Plan, and Requirements are reviewed and updated.
-- A goal for the iteration and at least 1 milestone are defined and written in the Iteration Plan.- 
+- A goal for the iteration and at least 1 milestone are defined and written in the Iteration Plan.
 - Major work for the iteration is defined and recorded in the Iteration Plan.
 - The application design is reviewed and revised (if needed) for new features to be added.
 - Tasks are defined and written in the Project Backlog on Github.
