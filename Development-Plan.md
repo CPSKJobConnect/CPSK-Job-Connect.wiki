@@ -1,9 +1,3 @@
-# Development Plan
-
-**Unikorn** edited this page on Aug 27, 2025 · 1 revision  
-
----
-
 ## Process
 The application will be implemented in multiple iterations.  
 Each iteration has a duration of one week (or as agreed upon).  
