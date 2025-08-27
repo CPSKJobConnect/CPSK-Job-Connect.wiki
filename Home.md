@@ -5,4 +5,5 @@ Welcome to the CPSK-Job-Connect wiki!
 - [SRS (Google Docs)](https://docs.google.com/document/d/1SW6xmHok133B6hm0BJCqldqJfd5ge6KRfYUEzSflthg/edit?usp=sharing)
 - [Vision Statement](https://github.com/Thanchida/CPSK-Job-Connect/wiki/Vision-Statement)
 - [Requirements](https://github.com/Thanchida/CPSK-Job-Connect/wiki/Requirements)
+- [Development Plan](https://github.com/Thanchida/CPSK-Job-Connect/wiki/Development-Plan)
 - [Team Agreement](https://github.com/Thanchida/CPSK-Job-Connect/wiki/Team-Agreement)
