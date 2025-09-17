@@ -1,3 +1,12 @@
+## Code Formatting Rules
+| **Rule** | **Description** |
+|----------|-----------------|
+|Indentation|2 spaces per indentation level.|
+|Line Length|Max 90 characters per line.|
+|Blank Line|- Two blank lines before top-level declarations (e.g., classes, functions).<br> - One blank line between methods within classes or functions.<br> - One blank line at the end of each file.| 
+|Semicolons|Always use semicolons.|
+|Imports|Sort imports: 1) external, 2) absolute aliases, 3) relative.|
+
 ## Naming Conventions
 **File Naming:**
 - Use PascalCase for page/component files: HomePage.tsx, UserProfile.tsx.
@@ -36,13 +45,14 @@ const fetchJob = async (): Promise<any> => {
 }
 ```
 
+## Security & Best Practices
 
-## Code Formatting Rules
-| **Rule** | **Description** |
-|----------|-----------------|
-|Indentation|2 spaces per indentation level.|
-|Line Length|Max 90 characters per line.|
-|Blank Line|- Two blank lines before top-level declarations (e.g., classes, functions).<br> - One blank line between methods within classes or functions.<br> - One blank line at the end of each file.| 
-|Semicolons|Always use semicolons.|
-|Imports|Sort imports: 1) external, 2) absolute aliases, 3) relative.|
+- Always sanitize inputs (use zod for validation).
 
+- Use parameterized queries (Prisma does this automatically).
+
+- Don’t expose sensitive fields (passwords, tokens).
+
+- Use bcrypt for passwords.
+
+- Use NextAuth.js or similar for authentication.
