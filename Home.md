@@ -7,3 +7,4 @@ Welcome to the CPSK-Job-Connect wiki!
 - [Requirements](https://github.com/Thanchida/CPSK-Job-Connect/wiki/Requirements)
 - [Development Plan](https://github.com/Thanchida/CPSK-Job-Connect/wiki/Development-Plan)
 - [Team Agreement](https://github.com/Thanchida/CPSK-Job-Connect/wiki/Team-Agreement)
+- [[Coding Guidelines]]
