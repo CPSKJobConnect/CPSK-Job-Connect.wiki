@@ -48,11 +48,18 @@ const fetchJob = async (): Promise<any> => {
 ## Security & Best Practices
 
 - Always sanitize inputs (use zod for validation).
-
 - Use parameterized queries (Prisma does this automatically).
-
 - Don’t expose sensitive fields (passwords, tokens).
-
 - Use bcrypt for passwords.
-
 - Use NextAuth.js or similar for authentication.
+
+## Performance
+
+- Use Prisma select to fetch only needed fields:
+```
+await prisma.user.findMany({
+  select: { id: true, email: true } // no password!
+})
+```
+- Use caching (e.g., React Query, Redis) for expensive queries.
+- Use indexes in Prisma schema for frequently queried fields.
